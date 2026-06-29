@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manga Zone | متجر المانجا والأنمي</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- استدعاء أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- الهيدر / شريط التنقل -->
+    <header>
+        <div class="header-container">
+            <div class="logo-area">
+                <img src="image_db1d7d.jpg" alt="Manga Zone Logo" class="site-logo">
+                <span class="brand-name">Manga <span class="purple-text">Zone</span></span>
+            </div>
+            
+            <nav class="nav-links">
+                <a href="#" class="nav-item active">الرئيسية</a>
+                <a href="#manga-sec" class="nav-item">مانجا</a>
+                <a href="#figures-sec" class="nav-item">مجسمات (Figures)</a>
+                <a href="#clothes-sec" class="nav-item">ملابس</a>
+                <a href="#contact-sec" class="nav-item">تواصل معنا</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="ابحث عن أنمي...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="cart-icon" onclick="toggleCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- البانر الرئيسي -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>مرحباً بكم في منطقة الأوتاكو الأولى!</h1>
+            <p>اكتشف أحدث مجلدات المانجا، المجسمات النادرة، والإكسسوارات الحصرية لأشهر الأنميات.</p>
+            <a href="#manga-sec" class="btn-primary">تسوق الآن</a>
+        </div>
+    </section>
+
+    <!-- الأقسام الرئيسية للمتجر -->
+    <main class="container">
+        
+        <!-- 1. قسم المانجا -->
+        <section id="manga-sec" class="store-section">
+            <h2 class="section-title">أحدث مجلدات المانجا الحصرية</h2>
+            <div class="products-grid">
+                
+                <!-- مانجا 1 -->
+                <div class="product-card">
+                    <div class="badge">جديد</div>
+                    <img src="https://i.postimg.co/N0f6nC7G/onepiece-manga.jpg" alt="One Piece Manga">
+                    <div class="product-info">
+                        <h3>مانجا ون بيس - المجلد 100</h3>
+                        <div class="price">150 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('مانجا ون بيس - المجلد 100', 150)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- مانجا 2 -->
+                <div class="product-card">
+                    <img src="https://i.postimg.co/8knXp780/aot-manga.jpg" alt="Attack on Titan Manga">
+                    <div class="product-info">
+                        <h3>مانجا هجوم العمالقة - المجلد 1</h3>
+                        <div class="price">140 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('مانجا هجوم العمالقة - المجلد 1', 140)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- مانجا 3 -->
+                <div class="product-card">
+                    <div class="badge">الأكثر مبيعاً</div>
+                    <img src="https://i.postimg.co/g2bM7b14/jjk-manga.jpg" alt="Jujutsu Kaisen Manga">
+                    <div class="product-info">
+                        <h3>جوجوتسو كايسن - المجلد 0</h3>
+                        <div class="price">160 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('جوجوتسو كايسن - المجلد 0', 160)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- مانجا 4 -->
+                <div class="product-card">
+                    <img src="https://i.postimg.co/fW0N0wYm/demonslayer-manga.jpg" alt="Demon Slayer Manga">
+                    <div class="product-info">
+                        <h3>قاتل الشياطين - المجلد 23</h3>
+                        <div class="price">145 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('قاتل الشياطين - المجلد 23', 145)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. قسم المجسمات -->
+        <section id="figures-sec" class="store-section">
+            <h2 class="section-title">مجسمات وفيجرز نادرة (Figures)</h2>
+            <div class="products-grid">
+                
+                <!-- فيجر 1 -->
+                <div class="product-card">
+                    <div class="badge">الأكثر طلباً</div>
+                    <img src="https://i.postimg.co/D0mC4Zky/luffy-fig.jpg" alt="Luffy Gear 5">
+                    <div class="product-info">
+                        <h3>مجسم لوفي - Gear 5 (ثلاثي الأبعاد)</h3>
+                        <div class="price">850 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('مجسم لوفي - Gear 5', 850)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- فيجر 2 -->
+                <div class="product-card">
+                    <div class="badge">نادر</div>
+                    <img src="https://i.postimg.co/43mBq70z/zoro-sword.jpg" alt="Zoro Katana">
+                    <div class="product-info">
+                        <h3>سيف كاتانا زورو الوجيه - حجم كامل</h3>
+                        <div class="price">1200 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('سيف كاتانا زورو الوجيه', 1200)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- فيجر 3 -->
+                <div class="product-card">
+                    <img src="https://i.postimg.co/9fXm7pG0/goku-fig.jpg" alt="Goku Figure">
+                    <div class="product-info">
+                        <h3>مجسم غوكو سوبر سايان غود 25سم</h3>
+                        <div class="price">720 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('مجسم غوكو سوبر سايان غود', 720)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- فيجر 4 -->
+                <div class="product-card">
+                    <div class="badge">جديد</div>
+                    <img src="https://i.postimg.co/9M9X7r1j/naruto-fig.jpg" alt="Naruto Figure">
+                    <div class="product-info">
+                        <h3>مجسم ناروتو اوزوماكي وضع الناسك</h3>
+                        <div class="price">690 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('مجسم ناروتو وضع الناسك', 690)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- فيجر 5 -->
+                <div class="product-card">
+                    <img src="https://i.postimg.co/6px9Z1Xm/sukuna-fig.jpg" alt="Sukuna Figure">
+                    <div class="product-info">
+                        <h3>مجسم ريومن سوكونا - جوجوتسو كايسن</h3>
+                        <div class="price">950 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('مجسم ريومن سوكونا', 950)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- فيجر 6 -->
+                <div class="product-card">
+                    <div class="badge">إصدار محدود</div>
+                    <img src="https://i.postimg.co/vHQgS330/levi-fig.jpg" alt="Levi Figure">
+                    <div class="product-info">
+                        <h3>مجسم القائد ليفاي أكرمان - هجوم العمالقة</h3>
+                        <div class="price">1100 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('مجسم ليفاي أكرمان', 1100)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. قسم الملابس -->
+        <section id="clothes-sec" class="store-section">
+            <h2 class="section-title">ملابس وتيشرتات أوتاكو قطن 100%</h2>
+            <div class="products-grid">
+                
+                <!-- لباس 1 -->
+                <div class="product-card">
+                    <div class="badge">الأكثر مبيعاً</div>
+                    <img src="https://i.postimg.co/X7Wq1v6n/yugioh-hoodie.jpg" alt="Yu-Gi-Oh Hoodie">
+                    <div class="product-info">
+                        <h3>هودي أنمي يوجيوه مطرز أوفرسايز</h3>
+                        <div class="price">450 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('هودي أنمي يوجيوه مطرز', 450)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- لباس 2 -->
+                <div class="product-card">
+                    <img src="https://i.postimg.co/3wXg7PzG/akatsuki-shirt.jpg" alt="Akatsuki T-Shirt">
+                    <div class="product-info">
+                        <h3>تيشرت أسود ناروتو سحابة الأكاتسكي</h3>
+                        <div class="price">280 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('تيشرت ناروتو سحابة الأكاتسكي', 280)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- لباس 3 -->
+                <div class="product-card">
+                    <div class="badge">جديد</div>
+                    <img src="https://i.postimg.co/bJFtWTLY/gojo-shirt.jpg" alt="Gojo Shirt">
+                    <div class="product-info">
+                        <h3>تيشرت غوجو ساتورو - Infinite Void</h3>
+                        <div class="price">290 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('تيشرت غوجو ساتورو', 290)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- لباس 4 -->
+                <div class="product-card">
+                    <img src="https://i.postimg.co/tCg3r8n4/aot-hoodie.jpg" alt="AOT Hoodie">
+                    <div class="product-info">
+                        <h3>هودي فيلق الاستطلاع - أجنحة الحرية</h3>
+                        <div class="price">480 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('هودي فيلق الاستطلاع', 480)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- لباس 5 -->
+                <div class="product-card">
+                    <img src="https://i.postimg.co/qvgw93rV/luffy-shirt.jpg" alt="One Piece Luffy Shirt">
+                    <div class="product-info">
+                        <h3>تيشرت لوفي الوفي - طاقم قبعة القش</h3>
+                        <div class="price">270 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('تيشرت لوفي الوفي', 270)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+
+                <!-- لباس 6 -->
+                <div class="product-card">
+                    <div class="badge">خصم 15%</div>
+                    <img src="https://i.postimg.co/FsL7M0x2/killua-shirt.jpg" alt="Killua T-shirt">
+                    <div class="product-info">
+                        <h3>تيشرت كيلوا زولاديك - هنتر x هنتر</h3>
+                        <div class="price">250 جنيه</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('تيشرت كيلوا زولاديك', 250)">إضافة للسلة <i class="fas fa-cart-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. قسم تواصل معنا -->
+        <section id="contact-sec" class="store-section contact-section">
+            <h2 class="section-title">تواصل معنا</h2>
+            <div class="contact-box">
+                <form id="contactForm" onsubmit="handleContactSubmit(event)">
+                    <div class="form-group">
+                        <label>الاسم بالكامل</label>
+                        <input type="text" id="contactName" required placeholder="أدخل اسمك الكريم">
+                    </div>
+                    <div class="form-group">
+                        <label>البريد الإلكتروني</label>
+                        <input type="email" id="contactEmail" required placeholder="name@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>رسالتك أو استفسارك</label>
+                        <textarea id="contactMessage" rows="5" required placeholder="اكتب استفسارك بخصوص المنتجات هنا..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">إرسال الرسالة <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- نافذة سلة المشتريات الجانبية -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>سلة المشتريات</h3>
+            <i class="fas fa-times close-cart" onclick="toggleCart()"></i>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="empty-msg">السلة فارغة حالياً.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total-price">الإجمالي: <span id="cart-total">0</span> جنيه</div>
+            <button class="checkout-btn">إتمام الشراء</button>
+        </div>
+    </div>
+
+    <!-- أسفل الصفحة -->
+    <footer>
+        <p>جميع الحقوق محفوظة © 2026 لموقع <span class="purple-text">Manga Zone</span>. صنع بكل شغف للأوتاكو.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
